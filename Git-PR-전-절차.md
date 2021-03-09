@@ -1,4 +1,4 @@
-1. 본인이 작업할 branch 만들기 -> git checkout -b [branch 이름]
+1. 본인이 작업할 branch 만들기 -> git checkout -b [branch 이름] 작업 전에 git pull --rebase origin develop
 2. 작업하고 커밋하고 푸시하기
 3. git fetch
 4. git pull --rebase origin develop
